@@ -1,0 +1,48 @@
+
+
+body {
+  font-family: sans-serif;
+  background: #fff;
+  margin: 40px;
+}
+
+#toast-container {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 8px;
+  width: 300px;
+}
+
+.toast {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.toast.closing {
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.toast-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #999;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.toast-close:hover {
+  color: #333;
+}
